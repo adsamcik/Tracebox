@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Europe/Prague",
+  "checkoutBaseline": "e0acac3",
+  "device": {
+    "avd": "Medium_Phone",
+    "android": "16 QPR2",
+    "sdkFull": "36.1",
+    "abi": "x86_64",
+    "rotationSettingsRestored": { "accelerometerRotation": 1, "userRotation": 0 },
+    "leftRunning": true,
+    "foregroundActivity": "dev.tracebox.ui.compose.TraceboxDiagnosticsActivity"
+  },
+  "host": {
+    "package": "dev.tracebox.uxhost",
+    "uid": 10259,
+    "apkSha256": "a27d9676e552dd8f5127ae5d113dbc3e9a3d771450949fa19733bbe3103aef1f"
+  },
+  "receiver": {
+    "package": "dev.tracebox.uxreceiver",
+    "uid": 10260,
+    "apkSha256": "9e34029eb4d2885e0062aad5e636bf0ffb5e318e60bedbc257591a9fc1b71243"
+  },
+  "approvedSha256": "4b860926f6595cc1c130ab6bb04e386591ac417da4637aa5694f248320f042e9",
+  "share": {
+    "displayName": "tracebox.tbdiag",
+    "sizeMetadataBytes": 9882,
+    "readBytes": 9882,
+    "readSha256": "4b860926f6595cc1c130ab6bb04e386591ac417da4637aa5694f248320f042e9",
+    "zipEntries": 16
+  },
+  "rotatedSave": {
+    "providerUi": "com.google.android.documentsui",
+    "rotationWithPickerOpen": "landscape to portrait",
+    "savedNameInDownloads": "tracebox.tbdiag (1).zip",
+    "savedBytes": 9882,
+    "savedSha256": "4b860926f6595cc1c130ab6bb04e386591ac417da4637aa5694f248320f042e9",
+    "uiMessage": "Saved 9882 bytes.",
+    "cliValidatedEntries": 16,
+    "hostProcessId": 16797,
+    "activityDestroyedAt": "14:17:15.247",
+    "activityCreatedAt": "14:17:15.265",
+    "pickerResultAt": "14:17:15.267"
+  },
+  "focusedUnitTests": {
+    "tracebox-ui-compose": 15,
+    "tracebox-export-ui": 21,
+    "tracebox": 80,
+    "failures": 0
+  }
+}
