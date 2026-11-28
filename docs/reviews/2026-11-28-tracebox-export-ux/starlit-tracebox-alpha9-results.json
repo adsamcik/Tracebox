@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Europe/Prague",
+  "release": {
+    "version": "0.1.0-alpha.9",
+    "tag": "v0.1.0-alpha.9",
+    "tagObject": "9da1e0625db764aed2ab066d8ccdda394f278491",
+    "sourceCommit": "901858be168d7ce5188b82b879a722aeb9b0f7f2",
+    "publishedAtUtc": "2026-11-28T16:29:31Z",
+    "url": "https://github.com/adsamcik/Tracebox/releases/tag/v0.1.0-alpha.9",
+    "linuxReadinessRun": "https://github.com/adsamcik/Tracebox/actions/runs/46163775108",
+    "publicationRun": "https://github.com/adsamcik/Tracebox/actions/runs/46164971080",
+    "prerelease": true,
+    "verifiedReleaseAars": 10,
+    "matchingRegistryAars": 10,
+    "packagedNativeX86_64Sha256": "9238238a1c9bfc08bd546a9cbfcfaaad0e90efcbe4ffa8bed1deea70d8b145fb"
+  },
+  "consumer": {
+    "sourceCommit": "8e846f1c08231ecc9c8782913682ae1b8efbb86a",
+    "versionName": "1.6.1",
+    "versionCode": 8,
+    "variant": "debug",
+    "package": "com.adsamcik.starlitcoffee.traceboxverify",
+    "uid": 10261,
+    "path": "More → Settings → Support & privacy → Diagnostics",
+    "apkSha256": "f0b770b90dad4af29f645844b71788170f626cb0b9df90e1eb13c4dafe6c7c71",
+    "registry": "https://maven.pkg.github.com/adsamcik/Tracebox",
+    "focusedDiagnosticsTests": {
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "device": {
+    "avd": "Medium_Phone",
+    "serial": "emulator-5554",
+    "android": "16 QPR2",
+    "sdkFull": "36.1",
+    "abi": "x86_64",
+    "rotationSettingsRestored": {
+      "accelerometerRotation": 1,
+      "userRotation": 0
+    },
+    "appLanguageOverrideRestored": [],
+    "leftRunning": true,
+    "foregroundActivity": "com.adsamcik.starlitcoffee.traceboxverify/com.adsamcik.starlitcoffee.MainActivity"
+  },
+  "nativeCapture": {
+    "enabled": true,
+    "canonicalSocketPathBytes": 110,
+    "socketModeOctal": "0600",
+    "readiness": "durable",
+    "health": "ready",
+    "handlerPidBeforeExports": 30922,
+    "handlerPidAfterExports": 30922
+  },
+  "approved": {
+    "sha256": "c8112aef1171f04928c89b6e135440301d81ba3277e189ae322342ccc995d923",
+    "structuralRecords": 10,
+    "includedRecordBytes": 520,
+    "rawArtifacts": 0
+  },
+  "share": {
+    "receiverPackage": "dev.tracebox.uxreceiver",
+    "receiverUid": 10260,
+    "displayName": "tracebox.tbdiag",
+    "sizeMetadataBytes": 3310,
+    "readBytes": 3310,
+    "readSha256": "c8112aef1171f04928c89b6e135440301d81ba3277e189ae322342ccc995d923",
+    "zipEntries": 11
+  },
+  "rotatedSave": {
+    "providerUi": "com.google.android.documentsui",
+    "rotationWithPickerOpen": "portrait to landscape",
+    "activityRecreationTrigger": "temporary per-app language change to en-GB while Files was open",
+    "hostProcessId": 30806,
+    "activityDestroyedAt": "17:36:38.317",
+    "activityCreatedAt": "17:36:38.339",
+    "pickerResultAt": "17:36:38.346",
+    "savedNameInDownloads": "tracebox.tbdiag (4).zip",
+    "savedBytes": 3310,
+    "savedSha256": "c8112aef1171f04928c89b6e135440301d81ba3277e189ae322342ccc995d923",
+    "uiMessage": "Saved 3310 bytes.",
+    "cliValidatedEntries": 11
+  }
+}
