@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Europe/Prague",
+  "build": {
+    "starlitCoffeeCommit": "ce408f6424270e6bcce1eda7e0b450a816615266",
+    "traceboxCommit": "aea3a51cdd8cbb8cb8a636ea47370804a486036a",
+    "traceboxArtifactVersion": "0.1.0-alpha.8-aea3a51",
+    "traceboxAarSha256": {
+      "tracebox": "58e4800fdf0e7743786b5a6752f195103ce96285217f1b7725a1915331a68440",
+      "tracebox-ui-compose": "b9efaaf6af04a313aa359ac0f98c8577329e2fb51128358b7cd5e1069f23d6b3",
+      "tracebox-export-ui": "a14c8c676d6e0edba9cf92fb3d2dbde8f50b5fd19af044dd0c5740a98a6afc70"
+    },
+    "hostPackage": "com.adsamcik.starlitcoffee.traceboxverify",
+    "hostVersionName": "1.6.0",
+    "hostVersionCode": 7,
+    "hostUid": 10261,
+    "hostRoute": "More → Settings → Support & privacy → Diagnostics",
+    "managedCaptureOverride": "enableNativeCapture = false in the disposable build",
+    "managedApkSha256": "fa7ec1cad23993a282b52e0367828b9e1b62d950cfaee28ed288e06677461f39",
+    "defaultCaptureApkSha256": "c2a952b257312ab60c815705f6f13f35b631c353335706fab808f514716bde58"
+  },
+  "device": {
+    "avd": "Medium_Phone",
+    "serial": "emulator-5554",
+    "android": "16 QPR2",
+    "sdkFull": "36.1",
+    "abi": "x86_64",
+    "rotationSettingsRestored": { "accelerometerRotation": 1, "userRotation": 0 },
+    "appLanguageOverrideRestored": [],
+    "leftRunning": true,
+    "foregroundActivity": "com.adsamcik.starlitcoffee.traceboxverify/com.adsamcik.starlitcoffee.MainActivity"
+  },
+  "approved": {
+    "sha256": "4a53a22b3425113cf59a2d04bd9d5a96db0e93959f8ebb020562f8c57b3d43eb",
+    "structuralRecords": 3,
+    "includedRecordBytes": 156,
+    "rawArtifacts": 0
+  },
+  "share": {
+    "receiverPackage": "dev.tracebox.uxreceiver",
+    "receiverUid": 10260,
+    "displayName": "tracebox.tbdiag",
+    "sizeMetadataBytes": 1161,
+    "readBytes": 1161,
+    "readSha256": "4a53a22b3425113cf59a2d04bd9d5a96db0e93959f8ebb020562f8c57b3d43eb",
+    "zipEntries": ["manifest.cbor", "records/000001.tbr", "records/000002.tbr", "records/000003.tbr"]
+  },
+  "rotatedSave": {
+    "providerUi": "com.google.android.documentsui",
+    "rotationWithPickerOpen": "portrait to landscape",
+    "activityRecreationTrigger": "temporary per-app language change to en-GB while Files was open",
+    "hostProcessId": 21260,
+    "activityDestroyedAt": "15:25:48.823",
+    "activityCreatedAt": "15:25:48.850",
+    "pickerResultAt": "15:25:48.852",
+    "savedNameInDownloads": "tracebox.tbdiag (2).zip",
+    "savedBytes": 1161,
+    "savedSha256": "4a53a22b3425113cf59a2d04bd9d5a96db0e93959f8ebb020562f8c57b3d43eb",
+    "uiMessage": "Saved 1161 bytes.",
+    "cliValidatedEntries": 4
+  },
+  "defaultNativeCapture": {
+    "embeddedReadiness": "degraded",
+    "exportsAvailable": false,
+    "handlerExits": [
+      { "trigger": "startup", "startedAt": "15:17:25.754", "exitedAt": "15:17:27.792", "signal": 9 },
+      { "trigger": "enabled diagnostics in the UI", "startedAt": "15:19:54.368", "exitedAt": "15:19:56.057", "signal": 9 }
+    ]
+  }
+}
