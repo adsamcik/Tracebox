@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Europe/Prague",
+  "device": {
+    "avd": "Medium_Phone",
+    "serial": "emulator-5554",
+    "android": "16 QPR2",
+    "sdkFull": "36.1",
+    "abi": "x86_64",
+    "rotationSettingsRestored": {
+      "accelerometerRotation": 1,
+      "userRotation": 0
+    },
+    "appLanguageOverrideRestored": [],
+    "leftRunning": true,
+    "foregroundActivity": "com.adsamcik.starlitcoffee.traceboxverify/com.adsamcik.starlitcoffee.MainActivity"
+  },
+  "build": {
+    "starlitCoffeeCommit": "ffa60b3b0b3ebc477fbab5925dcdc8253daefc8e",
+    "hostPackage": "com.adsamcik.starlitcoffee.traceboxverify",
+    "hostVersionName": "1.6.1",
+    "hostVersionCode": 8,
+    "hostUid": 10261,
+    "nativeCaptureConfiguration": "unchanged from Starlit Coffee source and enabled on x86_64",
+    "starlitInstallSourceGitBlob": "1567793340d7fffc389334ea0b516e574a09a5d3",
+    "traceboxBaselineVersion": "0.1.0-alpha.8-aea3a51",
+    "traceboxFixedVersion": "0.1.0-alpha.8-96d488d",
+    "traceboxFixedSourceCommit": "96d488dd5014e270e760d7087bb305925839c565",
+    "traceboxLockedNativeInputsSha256": "21b6bc1e23eb0924efc697265cbf9c06aa12567e210d4a6c3564c67f3622802e",
+    "baselineApkSha256": "c57ff99545fee99bcce0c17bf43e3b3b4eea7438ad548862de2620b21c37dea0",
+    "fixedApkSha256": "f78b40cf6defd67c3132da33078c6075351efd4fa9c5b658c27b21d37e94c8d1",
+    "baselineApkNativeX86_64Sha256": "9fd9d88927ede241057bf299068b4c427eefa4225213bb71e47e8d2e67ec10a7",
+    "fixedApkNativeX86_64Sha256": "9238238a1c9bfc08bd546a9cbfcfaaad0e90efcbe4ffa8bed1deea70d8b145fb"
+  },
+  "handler": {
+    "canonicalSocketPath": "/data/user/0/com.adsamcik.starlitcoffee.traceboxverify/no_backup/tracebox/native-handler/tracebox-handler.sock",
+    "canonicalSocketPathBytes": 110,
+    "baselinePathAddressCapacityIncludingNul": 108,
+    "baselinePid": 25106,
+    "baselineStartedAt": "16:17:33.114",
+    "baselineDiedAt": "16:17:34.537",
+    "baselineExitSignal": 9,
+    "baselineSocketExisted": false,
+    "baselineReadiness": "degraded",
+    "fixedPidBeforeForceStop": 25511,
+    "fixedOriginalSocketInode": 247732,
+    "socketInodeWithAppStopped": 247732,
+    "fixedRestartedPid": 25827,
+    "fixedRestartedSocketInode": 247740,
+    "socketModeOctal": "0600",
+    "fixedReadiness": "durable",
+    "fixedHealth": "ready",
+    "pidBeforeShareAndSave": 25827,
+    "pidAfterShareAndSave": 25827,
+    "hostLinuxLongPathSyscallRegression": "passed",
+    "standaloneAndroidShellDomainAliasProbe": "EACCES",
+    "realAndroidAppDomainLongPath": "passed"
+  },
+  "approved": {
+    "sha256": "7ea7630ec96ca01b99458ea0d2c8626573a7bad0487c1aa7cfbe0843b2acb00e",
+    "structuralRecords": 8,
+    "includedRecordBytes": 416,
+    "rawArtifacts": 0
+  },
+  "share": {
+    "receiverPackage": "dev.tracebox.uxreceiver",
+    "receiverUid": 10260,
+    "displayName": "tracebox.tbdiag",
+    "sizeMetadataBytes": 2696,
+    "readBytes": 2696,
+    "readSha256": "7ea7630ec96ca01b99458ea0d2c8626573a7bad0487c1aa7cfbe0843b2acb00e",
+    "zipEntries": 9
+  },
+  "rotatedSave": {
+    "providerUi": "com.google.android.documentsui",
+    "rotationWithPickerOpen": "portrait to landscape",
+    "activityRecreationTrigger": "temporary per-app language change to en-GB while Files was open",
+    "hostProcessId": 25753,
+    "activityDestroyedAt": "16:20:57.071",
+    "activityCreatedAt": "16:20:57.094",
+    "pickerResultAt": "16:20:57.097",
+    "savedNameInDownloads": "tracebox.tbdiag (3).zip",
+    "savedBytes": 2696,
+    "savedSha256": "7ea7630ec96ca01b99458ea0d2c8626573a7bad0487c1aa7cfbe0843b2acb00e",
+    "uiMessage": "Saved 2696 bytes.",
+    "cliValidatedEntries": 9
+  }
+}
