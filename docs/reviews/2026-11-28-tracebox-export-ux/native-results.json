@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Europe/Prague",
+  "traceboxSource": "89e73e8eccba80fd59a9f07b9c33c2d170506a9e",
+  "emulator": {
+    "avd": "Medium_Phone",
+    "android": "16 QPR2",
+    "sdkFull": "36.1",
+    "abi": "x86_64",
+    "buildFingerprint": "google/sdk_gphone64_x86_64/emu64xa:16/BE4B.251210.005/14574095:user/release-keys",
+    "portraitPixels": [1080, 2400],
+    "densityDpi": 420,
+    "rotationSettingsRestored": { "accelerometerRotation": 1, "userRotation": 0 }
+  },
+  "fixtures": {
+    "host": {
+      "package": "dev.tracebox.uxhost",
+      "uid": 10259,
+      "apkSha256": "a25549f75bcb4261622096e6736e5670e676f0d9132ef81dd828dd6bc2e3760e"
+    },
+    "receiver": {
+      "package": "dev.tracebox.uxreceiver",
+      "uid": 10260,
+      "apkSha256": "8f2d07819fe7c544a9540917e86026c30de7a8ae8997be98d0236c7accb14af1"
+    },
+    "deviceFixturesUseSyntheticDataOnly": true
+  },
+  "starlitCoffeeInspection": {
+    "package": "com.adsamcik.starlitcoffee.debug",
+    "versionName": "1.6.0",
+    "versionCode": 7,
+    "targetSdk": 37,
+    "status": "Diagnostics are not ready yet",
+    "readiness": "degraded",
+    "health": "degraded",
+    "diagnosticsSwitch": "off",
+    "minimumLogLevel": "Off",
+    "recordsInProcessSession": 0,
+    "approvalOpened": false
+  },
+  "review": {
+    "sha256": "1127f752688c875f97dfbf08d4769ce902e6b0eee22e88d0c815cebdb251fc58",
+    "includedRecords": 4,
+    "includedRecordBytes": 1386,
+    "sizeLabel": "1 KB total",
+    "cancelMessage": "Package review was cancelled."
+  },
+  "share": {
+    "chooser": "com.android.intentresolver",
+    "displayedName": "tbdiag-dadffd2f-91fe-4561-9e27-6d21b38ee727.tbdiag",
+    "receiverOpenedUri": true,
+    "receiverByteCount": 2742,
+    "receiverSha256": "1127f752688c875f97dfbf08d4769ce902e6b0eee22e88d0c815cebdb251fc58",
+    "archiveEntryCount": 5,
+    "openableColumnsQueryReturnedMetadata": false
+  },
+  "files": {
+    "providerUi": "com.google.android.documentsui",
+    "folder": "Downloads",
+    "normalSave": {
+      "suggestedName": "tracebox.tbdiag",
+      "actualName": "tracebox.tbdiag.zip",
+      "bytes": 2742,
+      "sha256": "1127f752688c875f97dfbf08d4769ce902e6b0eee22e88d0c815cebdb251fc58",
+      "appMessage": "Saved 2742 bytes.",
+      "cliValidatedEntries": 5,
+      "decodedRecordTypes": ["LogRecord", "LogRecord", "LogRecord", "ExceptionRecord"],
+      "syntheticValueRedacted": true
+    },
+    "saveAfterRotation": {
+      "hostProcessId": 7321,
+      "emptyFileSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "recoveryMessage": "Review diagnostics first.",
+      "attempts": [
+        {
+          "actualName": "tracebox-rotation.tbdiag.zip",
+          "bytes": 0,
+          "activityDestroyAt": "11:17:00.420",
+          "activityCreateAt": "11:17:00.450",
+          "activityResultAt": "11:17:00.452"
+        },
+        {
+          "actualName": "tracebox-rotation-repeat.tbdiag.zip",
+          "bytes": 0,
+          "activityDestroyAt": "11:18:02.844",
+          "activityCreateAt": "11:18:02.862",
+          "activityResultAt": "11:18:02.866"
+        }
+      ]
+    }
+  }
+}
