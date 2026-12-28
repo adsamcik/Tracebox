@@ -11,6 +11,7 @@ import android.net.Uri
 import android.os.Build
 import android.os.IBinder
 import android.os.Looper
+import android.view.WindowInsets
 import dev.tracebox.anr.AnrCandidate
 import dev.tracebox.anr.AnrPolicy
 import dev.tracebox.anr.AnrWatchdog
@@ -5646,7 +5647,17 @@ class TraceboxPackageDisclosureActivity : Activity() {
                 }
             })
         }
-        setContentView(android.widget.ScrollView(this).apply { addView(content) })
+        setContentView(android.widget.ScrollView(this).apply {
+            isFillViewport = true
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                setOnApplyWindowInsetsListener { view, insets ->
+                    val safe = insets.getInsets(WindowInsets.Type.systemBars() or WindowInsets.Type.displayCutout())
+                    view.setPadding(safe.left, safe.top, safe.right, safe.bottom)
+                    insets
+                }
+            }
+            addView(content)
+        })
     }
 
     private fun resolveDisclosureSurfaceColor(): Int {

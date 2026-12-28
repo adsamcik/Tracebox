@@ -5,6 +5,13 @@ once its public API stabilizes.
 
 ## Unreleased
 
+## [0.1.0-alpha.10] - 2026-12-28
+
+### Fixed
+
+- The diagnostic package review now keeps the title and scrollable controls clear of
+  system bars and display cutouts in portrait and landscape.
+
 ## [0.1.0-alpha.9] - 2026-11-28
 
 ### Fixed
